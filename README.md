@@ -120,6 +120,6 @@ It contains general guidelines for writing clean and maintainable code in Angula
 In the last commit we wrapped up the agentic tooling so every AI tool — Claude Code, Codex, Cursor, Junie and VS Code — works from the same conventions and the same servers:
 
 - **Hardened `.aiignore`** so agents never read secrets, credentials or environment files (`.env`, `*.pem`, `*.key`, Angular `environment*.ts`, etc.).
-- **Registered MCP servers** in `.mcp.json` (Angular CLI, Chrome DevTools, Figma, Figma Desktop and Nx) and mirrored them into the tool-specific locations that don't read the root file: `.vscode/mcp.json`, `.junie/mcp/mcp.json` and `.codex/config.toml`.
+- **Registered MCP servers** in `.mcp.json` (Angular CLI, Chrome DevTools and Nx) and mirrored them into the tool-specific locations that don't read the root file: `.vscode/mcp.json`, `.junie/mcp/mcp.json` and `.codex/config.toml`.
 - **Added thin per-agent files** (`.cursorrules`, `.junie/AGENTS.md`) that defer to `AGENTS.md`, plus `.claude/settings.json` to enable the project MCP servers.
 - **Renamed `.prettierrc` to `.prettierrc.json`** and added an `ng:update` script to `package.json` for upgrading Angular.

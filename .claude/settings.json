@@ -1,4 +1,4 @@
 {
-  "enabledMcpjsonServers": ["angular-cli", "chrome-devtools", "figma", "figma-desktop"],
+  "enabledMcpjsonServers": ["angular-cli", "chrome-devtools"],
   "enableAllProjectMcpServers": true
 }
